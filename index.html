@@ -1,0 +1,332 @@
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Weight of Stillness — Casting</title>
+  <meta name="description" content="Casting submissions for THE WEIGHT OF STILLNESS. Headshots, showreel links, availability." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6f8f9; --card:#ffffff; --muted:#6b7280; --text:#0f1724;
+      --accent:#0b5560; --accent-2:#0f3b3a; --danger:#9b2b2b;
+      --max-width:1100px; --radius:12px; --gap:20px; --shadow:0 12px 30px rgba(15,23,42,0.06);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;
+      background:linear-gradient(180deg,#f8fafb 0%, #eef3f5 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:28px 18px;display:grid;gap:var(--gap)}
+    header.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px;border-radius:12px;background:rgba(255,255,255,0.85);box-shadow:0 6px 18px rgba(15,23,42,0.04);position:sticky;top:12px;z-index:40}
+    .brand{display:flex;flex-direction:column}
+    .title{font-weight:700;color:var(--accent-2);margin:0}
+    .subtitle{margin:0;color:var(--muted);font-size:0.9rem}
+    nav.primary{display:flex;gap:10px;align-items:center}
+    nav.primary a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600}
+    nav.primary a.active{background:var(--accent);color:#fff}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    @media(max-width:980px){ .hero{grid-template-columns:1fr} .hero-right{order:-1} }
+
+    .hero-card{padding:28px;border-radius:16px;background:linear-gradient(180deg,#fff,#fbfcfd);box-shadow:var(--shadow)}
+    .eyebrow{color:var(--muted);margin:0 0 8px 0}
+    h1{margin:0 0 8px 0;font-size:28px}
+    p.lead{margin:0;color:var(--muted)}
+
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .pill{background:#f3f6f6;padding:8px 12px;border-radius:999px;color:var(--muted);font-size:0.9rem}
+
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+    .btn.secondary{background:#fff;color:var(--accent);border:1px solid rgba(11,85,96,0.08)}
+
+    .hero-right{display:flex;flex-direction:column;gap:10px}
+    .poster-wrapper{border-radius:12px;overflow:hidden;background:#e9eef0;padding:8px;display:flex;align-items:center;justify-content:center}
+    .poster{width:100%;height:auto;object-fit:contain;max-height:420px;border-radius:8px;display:block}
+
+    .main-grid{display:grid;grid-template-columns:1fr 360px;gap:28px}
+    @media(max-width:980px){ .main-grid{grid-template-columns:1fr} }
+
+    .panel{background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(15,23,42,0.03);box-shadow:var(--shadow)}
+    .roles{display:grid;gap:12px}
+    .role-card{display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfbfb);border:1px solid rgba(15,23,42,0.03)}
+    .role-badge{width:56px;height:56px;border-radius:10px;background:linear-gradient(180deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    .role-info h3{margin:0;font-size:16px;color:var(--accent-2)}
+    .brief{margin:6px 0 0 0;color:var(--muted)}
+    .casting-note{margin-top:8px;color:var(--muted);font-size:0.92rem}
+
+    .controls{display:flex;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+    .select,.search{padding:8px 10px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);font-size:0.95rem;background:#fff}
+    .search{min-width:220px}
+    .clear-btn{padding:8px 10px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);background:#fff;cursor:pointer}
+
+    details{background:var(--card);padding:12px;border-radius:10px;border:1px solid rgba(15,23,42,0.03);box-shadow:0 6px 18px rgba(15,23,42,0.03)}
+    summary{font-weight:700;cursor:pointer}
+
+    .submit{position:sticky;top:92px;padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfbfb);border:1px solid rgba(15,23,42,0.03);box-shadow:var(--shadow)}
+    .embed-wrap{margin-top:12px;border-radius:10px;overflow:hidden;border:1px solid #eee}
+    .embed-wrap iframe{display:block;width:100%;height:520px;border:0}
+
+    .contact{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+    .contact a{color:var(--accent);text-decoration:none;font-weight:600}
+
+    footer{margin-top:18px;color:var(--muted);font-size:0.9rem;text-align:center;padding-bottom:28px}
+
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header" role="banner">
+      <div class="brand">
+        <p class="title">THE WEIGHT OF STILLNESS</p>
+        <p class="subtitle">Casting • Short proof-of-concept & series (in development)</p>
+      </div>
+
+      <nav class="primary" aria-label="Primary navigation">
+        <a href="#roles" data-target="roles">Roles</a>
+        <a href="#production" data-target="production">Production</a>
+        <a href="#submit" data-target="submit">Submit</a>
+        <a href="#contact" data-target="contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-card" role="region" aria-label="Project overview">
+        <p class="eyebrow">Casting Now</p>
+        <h1 id="hero-heading">Casting for THE WEIGHT OF STILLNESS</h1>
+        <p class="lead">A quiet, intimate coming-of-age drama with a subtle supernatural edge. Casting teens and adult roles for a short proof-of-concept and future series development.</p>
+
+        <div class="meta" aria-hidden="false">
+          <span class="pill">Location: Dreadthorne (local)</span>
+          <span class="pill">Shoot dates: TBD — include availability</span>
+          <span class="pill">Compensation: unpaid / volunteer</span>
+        </div>
+
+        <div class="hero-actions" role="group" aria-label="Primary actions">
+          <a class="btn" href="#submit" id="openFormBtn">Open Casting Form</a>
+          <a class="btn secondary" id="printOneSheet">Printable One‑Sheet</a>
+          <a class="btn secondary" href="#roles">See Roles</a>
+        </div>
+
+        <p style="margin-top:12px;color:var(--danger);font-weight:700">Important: This is an unpaid / volunteer project. We will provide credits, meals on set, and festival submission support where possible.</p>
+      </div>
+
+      <aside class="hero-right" aria-label="Poster">
+        <div class="poster-wrapper" role="img" aria-label="Series poster">
+          <img src="poster.png" alt="Poster for The Weight of Stillness" class="poster" loading="lazy" width="900" height="560">
+        </div>
+        <p class="poster-caption" style="margin:0;color:var(--muted)">Some things don't leave. A short film proof-of-concept.</p>
+      </aside>
+    </section>
+
+    <!-- MAIN -->
+    <main class="main-grid" role="main">
+      <!-- LEFT: Roles + Production -->
+      <section>
+        <div class="panel" id="roles" aria-labelledby="roles-heading">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px">
+            <h2 id="roles-heading" style="margin:0;font-size:18px;color:var(--accent-2)">Selected roles</h2>
+            <p style="margin:0;color:var(--muted)">Read role notes before submitting.</p>
+          </div>
+
+          <p style="margin:0 0 12px 0;color:var(--muted);font-weight:600">Note: All characters are male-presenting.</p>
+
+          <!-- Controls -->
+          <div class="controls" role="region" aria-label="Role filters">
+            <label for="roleFilter" class="sr-only">Filter roles</label>
+            <select id="roleFilter" class="select" aria-label="Filter by role">
+              <option value="all">All roles</option>
+              <option value="teens">Teens (14–20)</option>
+              <option value="adults">Adults (40+)</option>
+            </select>
+
+            <label for="roleSearch" class="sr-only">Search roles</label>
+            <input id="roleSearch" class="search" type="search" placeholder="Search roles or notes" aria-label="Search roles">
+
+            <button id="clearSearch" class="clear-btn" title="Clear search">Clear</button>
+          </div>
+
+          <!-- Roles list -->
+          <div class="roles" id="rolesList" role="list">
+            <article class="role-card" data-age="teens" data-keywords="caleb reserved thoughtful stillness">
+              <div class="role-badge">C</div>
+              <div class="role-info">
+                <h3>Caleb — 17</h3>
+                <p class="brief">Thoughtful, reserved; notices small details. Central teen lead.</p>
+                <p class="casting-note"><strong>Casting notes:</strong> Male-presenting, 16–18. Quiet intensity; strong stillness and micro-expression work.</p>
+              </div>
+            </article>
+
+            <article class="role-card" data-age="teens" data-keywords="wyatt warm steady anchor">
+              <div class="role-badge">W</div>
+              <div class="role-info">
+                <h3>Wyatt — 18</h3>
+                <p class="brief">Warm, steady presence; subtle humor and emotional availability.</p>
+                <p class="casting-note"><strong>Casting notes:</strong> Male-presenting, 17–20. Natural warmth; believable chemistry with Caleb and Isla.</p>
+              </div>
+            </article>
+
+            <article class="role-card" data-age="teens" data-keywords="james sensitive guarded object">
+              <div class="role-badge">J</div>
+              <div class="role-info">
+                <h3>James — 17</h3>
+                <p class="brief">Sensitive and guarded; carries an object that matters.</p>
+                <p class="casting-note"><strong>Casting notes:</strong> Male-presenting, 16–18. Subtle, layered performance; comfortable with close-ups.</p>
+              </div>
+            </article>
+
+            <article class="role-card" data-age="teens" data-keywords="travis anxious observant">
+              <div class="role-badge">T</div>
+              <div class="role-info">
+                <h3>Travis — 15</h3>
+                <p class="brief">Anxious and observant; vulnerability and authenticity required.</p>
+                <p class="casting-note"><strong>Casting notes:</strong> Male-presenting, 14–16. Parent/guardian consent required for minors.</p>
+              </div>
+            </article>
+
+            <article class="role-card" data-age="teens" data-keywords="miles planner skeptical organized">
+              <div class="role-badge">M</div>
+              <div class="role-info">
+                <h3>Miles — 18</h3>
+                <p class="brief">Practical, quietly skeptical; the planner who keeps things organized.</p>
+                <p class="casting-note"><strong>Casting notes:</strong> Male-presenting, 17–20. Calm, analytical presence; good with subtle leadership moments.</p>
+              </div>
+            </article>
+
+            <article class="role-card" data-age="adults" data-keywords="rich warm steady adult">
+              <div class="role-badge">R</div>
+              <div class="role-info">
+                <h3>Rich — late 40s</h3>
+                <p class="brief">Warm, steady adult presence; grounded and lived-in performance.</p>
+                <p class="casting-note"><strong>Casting notes:</strong> Male-presenting, 45–55. Quiet authority and compassion; prior stage/film experience helpful.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- How to prepare -->
+        <div class="panel" style="margin-top:18px">
+          <h3 style="margin:0 0 8px 0;color:var(--accent-2)">How to prepare</h3>
+          <ul style="margin:0 0 0 18px;color:var(--muted)">
+            <li>Include a current headshot (or headshot URL) and a showreel link (YouTube/Vimeo/Drive).</li>
+            <li>Attach a short resume or list of relevant experience.</li>
+            <li>List your availability for the next 4 weeks and whether you can travel locally.</li>
+            <li>Minors: include parent/guardian name and email; parental consent required for on-set work.</li>
+          </ul>
+          <p style="margin-top:12px;color:var(--muted)"><strong>Time commitment:</strong> Expect weekend shoots and up to 4–6 production days across the next 2–3 months (exact schedule TBD).</p>
+        </div>
+
+        <!-- Production -->
+        <div id="production" style="margin-top:18px">
+          <details class="panel">
+            <summary>Production & shoot plan (collapsed by default)</summary>
+            <pre style="margin-top:8px;white-space:pre-wrap;color:var(--muted)">
+Weekend 1: Interiors (The Emotional Core)
+Saturday: Kitchens (INT) — Caleb's kitchen; Rich's kitchen; Travis's kitchen.
+Sunday: Rich's Living Room & Garage — The "Letter Scene."
+
+Weekend 2: Exteriors (Daylight & Rhythm)
+Saturday: The Lake (EXT) — Dock; Disposable Camera moment; Epilogue at golden hour.
+Sunday: Street & School Hallway (EXT/INT) — Morning Walk; Hallway reaction scenes.
+
+Weekend 3: Shortcut & Buffer — pickups and reshoots.
+
+Weekend 4: Night Woods (The Climax) — Night shoot; wrap & review.
+            </pre>
+            <p style="margin-top:8px;color:var(--muted)">Note: schedule may be adjusted. Confirm availability when submitting.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- RIGHT: Submit -->
+      <aside class="submit panel" id="submit" aria-labelledby="submit-heading">
+        <h2 id="submit-heading" style="margin:0 0 8px 0;color:var(--accent-2)">Submit for casting</h2>
+        <p style="margin:0 0 10px 0;color:var(--muted)">Please include: headshot (or headshot URL), showreel link (YouTube/Vimeo/Drive), resume, and availability for the next 4 weeks. If under 18, include parent/guardian name and email.</p>
+
+        <p style="margin:10px 0 0 0;color:var(--danger);font-weight:700">Important: This project is unpaid / volunteer. We will provide credits, meals on set, and festival submission support where possible.</p>
+
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd0lmI8H-i6cnAC6eSaYx1eofzQ2eKtfvfw43I6AqnN_EbsQg/viewform" target="_blank" rel="noopener noreferrer" style="margin-top:12px;display:inline-block">Open Google Form</a>
+
+        <p class="note" style="margin-top:12px;color:var(--muted)">Or submit directly below. If uploads fail, host headshots/showreels on Drive/Dropbox/Vimeo and paste links in the form.</p>
+
+        <div class="embed-wrap" aria-hidden="false" aria-label="Embedded casting form" style="margin-top:12px">
+          <iframe loading="lazy" src="https://docs.google.com/forms/d/e/1FAIpQLSd0lmI8H-i6cnAC6eSaYx1eofzQ2eKtfvfw43I6AqnN_EbsQg/viewform?embedded=true" title="Casting form for The Weight of Stillness"></iframe>
+        </div>
+
+        <div class="contact" id="contact">
+          <h3 style="margin:12px 0 6px 0;color:var(--accent-2)">Contact</h3>
+          <a href="mailto:pdx971ethan@gmail.com">pdx971ethan@gmail.com</a>
+          <a href="mailto:sheaton827@gmail.com">sheaton827@gmail.com</a>
+          <p style="margin:6px 0 0 0;color:var(--muted)">Privacy: Submissions are used for casting only and will not be shared outside the production team.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>Before publishing: test the form, confirm file settings, and verify the Google Sheet response destination.</p>
+    </footer>
+  </div>
+
+  <script>
+    // --- Robust, working filter + search for roles ---
+    document.addEventListener('DOMContentLoaded', function () {
+      const roleFilter = document.getElementById('roleFilter');
+      const roleSearch = document.getElementById('roleSearch');
+      const clearSearch = document.getElementById('clearSearch');
+      const rolesList = document.getElementById('rolesList');
+
+      // Normalize helper
+      function normalize(text) {
+        return (text || '').toString().trim().toLowerCase();
+      }
+
+      // Core update function: checks both filter and search query
+      function updateRoles() {
+        const filter = roleFilter.value; // 'all' | 'teens' | 'adults'
+        const query = normalize(roleSearch.value);
+        const cards = Array.from(rolesList.querySelectorAll('.role-card'));
+
+        cards.forEach(card => {
+          const age = (card.dataset.age || 'teens').toLowerCase();
+          const keywords = normalize(card.dataset.keywords || '');
+          // Use the visible text of the card as well (title + brief + casting-note)
+          const title = normalize(card.querySelector('h3')?.textContent || '');
+          const brief = normalize(card.querySelector('.brief')?.textContent || '');
+          const note = normalize(card.querySelector('.casting-note')?.textContent || '');
+          const combined = `${keywords} ${title} ${brief} ${note}`;
+
+          const matchesFilter = (filter === 'all') || (filter === 'teens' && age === 'teens') || (filter === 'adults' && age === 'adults');
+          const matchesQuery = !query || combined.indexOf(query) !== -1;
+
+          card.style.display = (matchesFilter && matchesQuery) ? '' : 'none';
+        });
+      }
+
+      // Wire events (no fragile selectors)
+      roleFilter.addEventListener('change', updateRoles);
+      roleSearch.addEventListener('input', updateRoles);
+      clearSearch.addEventListener('click', function () {
+        roleSearch.value = '';
+        updateRoles();
+        roleSearch.focus();
+      });
+
+      // Initialize on load
+      roleFilter.value = 'all';
+      updateRoles();
+    });
+  </script>
+</body>
+</html>
+```
